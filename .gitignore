@@ -1,0 +1,18 @@
+# build output
+dist/
+*.skill
+
+# python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local test runs - never commit real account data
+run/
+run_*/
+negator_run/
+setup/
+*.csv
